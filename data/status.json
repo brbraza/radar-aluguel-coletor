@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T18:47:17.669Z",
+  "atualizadoEm": "2026-12-06T18:43:59.261Z",
   "fontes": {
     "zap": {
       "ok": false,
@@ -42,16 +42,12 @@
       "erro": "HTTP 404"
     },
     "kellylima": {
-      "ok": true,
-      "paginas": 3,
-      "cartoes": 63,
-      "anuncios": 4,
-      "http": [
-        200,
-        200,
-        200
-      ],
-      "erro": null
+      "ok": false,
+      "paginas": 0,
+      "cartoes": 0,
+      "anuncios": 0,
+      "http": [],
+      "erro": "fetch failed"
     },
     "renatabarbosa": {
       "ok": false,
